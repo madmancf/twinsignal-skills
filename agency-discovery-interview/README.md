@@ -53,4 +53,4 @@ Copy the brief and send it to Olga and Yaroslav in reply to the message or email
 
 The interview runs in your AI app, under your account and that app's privacy terms. The skill sends nothing anywhere. Olga and Yaroslav see only the brief you send them.
 
-Version 0.3.3, 26 November 2026.
+Version 0.3.4, 28 November 2026.
